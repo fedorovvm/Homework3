@@ -67,7 +67,20 @@ public class Main {
                         "При потере "+lossWeight2+" грамм в день потребуется "+numberDays2+ " дней.%n"+
                 "В среднем потребуется "+numberDays3+ " день.%n");
         //Задание 8
-
-
+        int salaryM=67760;
+        int salaryD=83690;
+        int salaryK=76230;
+        double deltaM1=salaryM*0.1;
+        double deltaD1=salaryD*0.1;
+        double deltaK1=salaryK*0.1;
+        double newSalaryM1=salaryM+deltaM1;
+        double newSalaryD1=salaryD+deltaD1;
+        double newSalaryK1=salaryK+deltaK1;
+        double deltaM12=12*deltaM1;
+        double deltaD12=12*deltaD1;
+        double deltaK12=12*deltaK1;
+        System.out.printf ("Маша теперь получает "+ newSalaryM1 +" рублей. Годовой доход вырос на "+deltaM12+" рублей.%n"+
+                "Денис теперь получает "+ newSalaryD1 +" рублей. Годовой доход вырос на "+deltaD12+" рублей.%n"+
+                "Кристина теперь получает "+ newSalaryK1 +" рублей. Годовой доход вырос на "+deltaK12+" рублей.%n");
             }
     }
