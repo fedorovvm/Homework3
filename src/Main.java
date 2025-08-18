@@ -4,7 +4,7 @@ public class Main {
         int a=-159;
         byte b=67;
         short c=27897;
-        long d=987678965549l;
+        long d=987678965549L;
         float e=2.786f;
         double f=27.12;
         System.out.printf ( "Значение переменной a с типом int равно " + a+ ".%n" +
